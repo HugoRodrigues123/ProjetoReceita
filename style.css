@@ -1,0 +1,35 @@
+:root {
+  font-family: "Roboto", sans-serif;
+  line-height: 150%;
+}
+
+#page {
+  width: 800px;
+  padding: 24px;
+  background-color: bisque;
+  border-radius: 24px;
+  margin: 48px auto;
+  box-sizing: border-box;
+  border: 2px solid black;
+}
+
+body {
+  background-image: url(/assets/wafflewall.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+img {
+  width: 750px;
+  border-radius: 10%;
+  border: 2px solid black;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 140%;
+}
+
+h2 {
+  font-size: 24px;
+}
